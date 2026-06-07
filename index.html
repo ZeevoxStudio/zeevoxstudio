@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zeevox Studio — AI-Powered Web Design & Development</title>
+  <meta name="description" content="Zeevox Studio crafts premium AI-powered web experiences that captivate, convert, and redefine digital presence." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CANVAS BACKGROUND ========== -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ========== CUSTOM CURSOR ========== -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ========== NAV ========== -->
+  <nav class="nav" id="mainNav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <img src="logo.png" alt="Zeevox" class="logo-img" />
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav">Start Project</a>
+      <button class="nav-burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span> AI-Powered Studio · Est. 2024
+      </div>
+      <h1 class="hero-title reveal-up">
+        We Build<br />
+        <span class="gradient-text">Digital Worlds</span><br />
+        That Convert
+      </h1>
+      <p class="hero-sub reveal-up">
+        Premium web design & development fused with AI intelligence.<br />
+        From concept to launch — beautifully, precisely, rapidly.
+      </p>
+      <div class="hero-cta reveal-up">
+        <a href="#portfolio" class="btn-primary">
+          <span>View Our Work</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn-ghost">Get Free Audit</a>
+      </div>
+      <div class="hero-stats reveal-up">
+        <div class="stat"><span class="stat-num" data-target="150">0</span><span>+</span><p>Projects Shipped</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="98">0</span><span>%</span><p>Client Satisfaction</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="40">0</span><span>+</span><p>Industry Awards</p></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right">
+      <div class="hero-card glass-card">
+        <div class="card-header">
+          <div class="card-dots"><span></span><span></span><span></span></div>
+          <span class="card-tag">Live Preview</span>
+        </div>
+        <div class="card-mockup">
+          <div class="mock-bar"></div>
+          <div class="mock-hero"></div>
+          <div class="mock-grid">
+            <div class="mock-block"></div>
+            <div class="mock-block"></div>
+            <div class="mock-block"></div>
+          </div>
+        </div>
+        <div class="card-metrics">
+          <div class="metric"><span class="metric-label">Performance</span><div class="metric-bar"><div class="metric-fill" style="width:96%"></div></div><span class="metric-val">96</span></div>
+          <div class="metric"><span class="metric-label">Accessibility</span><div class="metric-bar"><div class="metric-fill" style="width:100%"></div></div><span class="metric-val">100</span></div>
+          <div class="metric"><span class="metric-label">SEO</span><div class="metric-bar"><div class="metric-fill pink" style="width:98%"></div></div><span class="metric-val">98</span></div>
+        </div>
+      </div>
+      <div class="float-chip chip-1 glass-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        <span>2× Faster Launch</span>
+      </div>
+      <div class="float-chip chip-2 glass-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        <span>AI-Accelerated</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Web Design</span><span class="sep">✦</span>
+      <span>AI Integration</span><span class="sep">✦</span>
+      <span>Brand Identity</span><span class="sep">✦</span>
+      <span>eCommerce</span><span class="sep">✦</span>
+      <span>Motion Design</span><span class="sep">✦</span>
+      <span>SaaS Products</span><span class="sep">✦</span>
+      <span>Web Design</span><span class="sep">✦</span>
+      <span>AI Integration</span><span class="sep">✦</span>
+      <span>Brand Identity</span><span class="sep">✦</span>
+      <span>eCommerce</span><span class="sep">✦</span>
+      <span>Motion Design</span><span class="sep">✦</span>
+      <span>SaaS Products</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="section services">
+    <div class="container">
+      <div class="section-label reveal-up">What We Do</div>
+      <h2 class="section-title reveal-up">Services Built for <span class="gradient-text">Impact</span></h2>
+      <p class="section-sub reveal-up">Every engagement is a partnership. We embed ourselves in your mission and build digital experiences that set benchmarks.</p>
+      <div class="services-grid">
+
+        <div class="service-card glass-card reveal-up" data-delay="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="8" width="40" height="28" rx="3" stroke="url(#g1)" stroke-width="2"/>
+              <path d="M16 44h16M24 36v8" stroke="url(#g1)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M12 20h24M12 26h16" stroke="url(#g1)" stroke-width="2" stroke-linecap="round"/>
+              <defs><linearGradient id="g1" x1="4" y1="8" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#9b59b6"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>Web Design</h3>
+          <p>Pixel-perfect interfaces crafted to captivate. We design with intent — every element purposeful, every interaction delightful.</p>
+          <ul class="service-list">
+            <li>UI/UX Design Systems</li>
+            <li>Responsive Layouts</li>
+            <li>Interaction Design</li>
+            <li>Prototyping & Testing</li>
+          </ul>
+          <a href="#contact" class="service-link">Explore <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M8 3l5 5-5 5"/></svg></a>
+        </div>
+
+        <div class="service-card glass-card reveal-up" data-delay="100">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 14l8-6 8 6 8-6 8 6" stroke="url(#g2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M8 24l8-6 8 6 8-6 8 6" stroke="url(#g2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M8 34l8-6 8 6 8-6 8 6" stroke="url(#g2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="g2" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#ff6ec7"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>Web Development</h3>
+          <p>Clean, scalable code that performs under pressure. From landing pages to complex SaaS platforms, we ship on time.</p>
+          <ul class="service-list">
+            <li>React / Next.js Apps</li>
+            <li>CMS Integration</li>
+            <li>API Development</li>
+            <li>Performance Optimization</li>
+          </ul>
+          <a href="#contact" class="service-link">Explore <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M8 3l5 5-5 5"/></svg></a>
+        </div>
+
+        <div class="service-card glass-card reveal-up" data-delay="200">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="16" stroke="url(#g3)" stroke-width="2"/>
+              <path d="M16 24c0-4.4 3.6-8 8-8s8 3.6 8 8" stroke="url(#g3)" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="24" cy="28" r="4" stroke="url(#g3)" stroke-width="2"/>
+              <path d="M8 24H4M44 24h-4M24 8V4M24 44v-4" stroke="url(#g3)" stroke-width="2" stroke-linecap="round"/>
+              <defs><linearGradient id="g3" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#7b2fff"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>AI Integration</h3>
+          <p>Supercharge your product with AI. Chatbots, recommendation engines, content generators — we make intelligence accessible.</p>
+          <ul class="service-list">
+            <li>LLM-Powered Features</li>
+            <li>AI Chatbots & Agents</li>
+            <li>Smart Automation</li>
+            <li>Predictive Analytics</li>
+          </ul>
+          <a href="#contact" class="service-link">Explore <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M8 3l5 5-5 5"/></svg></a>
+        </div>
+
+        <div class="service-card glass-card reveal-up" data-delay="300">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 4L4 14v20l20 10 20-10V14L24 4z" stroke="url(#g4)" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M4 14l20 10m0 0l20-10M24 24v20" stroke="url(#g4)" stroke-width="2"/>
+              <defs><linearGradient id="g4" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#ff6ec7"/><stop offset="1" stop-color="#7b2fff"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>Brand Identity</h3>
+          <p>Your brand is a promise. We craft visual identities that tell your story instantly and stick in memory permanently.</p>
+          <ul class="service-list">
+            <li>Logo & Visual Systems</li>
+            <li>Brand Strategy</li>
+            <li>Style Guides</li>
+            <li>Motion Branding</li>
+          </ul>
+          <a href="#contact" class="service-link">Explore <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M8 3l5 5-5 5"/></svg></a>
+        </div>
+
+        <div class="service-card glass-card reveal-up" data-delay="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 12h36v24H6z" stroke="url(#g5)" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M14 20h20M14 26h12M14 32h16" stroke="url(#g5)" stroke-width="2" stroke-linecap="round"/>
+              <path d="M32 8v8M16 8v8M38 8v8M10 8v8" stroke="url(#g5)" stroke-width="2" stroke-linecap="round"/>
+              <defs><linearGradient id="g5" x1="6" y1="8" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#00d4ff"/><stop offset="0.5" stop-color="#7b2fff"/><stop offset="1" stop-color="#ff6ec7"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>eCommerce</h3>
+          <p>Revenue-optimized storefronts that turn browsers into buyers. Every touchpoint engineered for conversion.</p>
+          <ul class="service-list">
+            <li>Shopify / Custom Stores</li>
+            <li>Checkout Optimization</li>
+            <li>Product Configurators</li>
+            <li>Headless Commerce</li>
+          </ul>
+          <a href="#contact" class="service-link">Explore <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M8 3l5 5-5 5"/></svg></a>
+        </div>
+
+        <div class="service-card glass-card reveal-up" data-delay="100">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 6l3 9h9l-7 5 3 9-8-6-8 6 3-9-7-5h9z" stroke="url(#g6)" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M12 38l-6 4M36 38l6 4" stroke="url(#g6)" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="24" cy="44" r="2" stroke="url(#g6)" stroke-width="2"/>
+              <defs><linearGradient id="g6" x1="6" y1="6" x2="42" y2="44" gradientUnits="userSpaceOnUse"><stop stop-color="#ff6ec7"/><stop offset="1" stop-color="#00d4ff"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>Motion & 3D</h3>
+          <p>From silky micro-interactions to immersive 3D scenes — we add the kinetic layer that makes your digital world feel alive.</p>
+          <ul class="service-list">
+            <li>GSAP Animations</li>
+            <li>Three.js / WebGL</li>
+            <li>Lottie Animations</li>
+            <li>Video Production</li>
+          </ul>
+          <a href="#contact" class="service-link">Explore <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M8 3l5 5-5 5"/></svg></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO ========== -->
+  <section id="portfolio" class="section portfolio">
+    <div class="container">
+      <div class="section-label reveal-up">Our Work</div>
+      <h2 class="section-title reveal-up">Featured <span class="gradient-text">Projects</span></h2>
+      <p class="section-sub reveal-up">A curated selection of work we're proud to ship. Each project a story of collaboration and craft.</p>
+
+      <div class="portfolio-filter reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Design</button>
+        <button class="filter-btn" data-filter="ai">AI Products</button>
+        <button class="filter-btn" data-filter="brand">Branding</button>
+        <button class="filter-btn" data-filter="ecom">eCommerce</button>
+      </div>
+
+      <div class="portfolio-grid">
+        <div class="portfolio-item reveal-up" data-cat="web ai">
+          <div class="portfolio-card glass-card">
+            <div class="portfolio-img" style="background: linear-gradient(135deg, #00d4ff22 0%, #7b2fff44 100%);">
+              <div class="port-mockup pm-1"></div>
+              <div class="port-overlay">
+                <a href="#contact" class="port-btn">View Case Study</a>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <div class="port-tags"><span>AI Product</span><span>Web App</span></div>
+              <h3>NeuralFlow SaaS</h3>
+              <p>AI workflow automation platform with real-time collaboration and intelligent task routing.</p>
+              <div class="port-meta"><span>+340% User Retention</span><span>·</span><span>2024</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal-up" data-cat="ecom brand" data-delay="100">
+          <div class="portfolio-card glass-card">
+            <div class="portfolio-img" style="background: linear-gradient(135deg, #ff6ec722 0%, #7b2fff44 100%);">
+              <div class="port-mockup pm-2"></div>
+              <div class="port-overlay">
+                <a href="#contact" class="port-btn">View Case Study</a>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <div class="port-tags"><span>eCommerce</span><span>Branding</span></div>
+              <h3>Lumina Beauty Co.</h3>
+              <p>Luxury skincare brand with a headless Shopify storefront and bespoke visual identity.</p>
+              <div class="port-meta"><span>+280% Conversion</span><span>·</span><span>2024</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal-up" data-cat="web brand" data-delay="200">
+          <div class="portfolio-card glass-card">
+            <div class="portfolio-img" style="background: linear-gradient(135deg, #7b2fff22 0%, #00d4ff44 100%);">
+              <div class="port-mockup pm-3"></div>
+              <div class="port-overlay">
+                <a href="#contact" class="port-btn">View Case Study</a>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <div class="port-tags"><span>Web Design</span><span>Brand</span></div>
+              <h3>Apex Ventures</h3>
+              <p>Premium VC firm website with an editorial layout, animated data visualizations, and portfolio showcase.</p>
+              <div class="port-meta"><span>Featured on Awwwards</span><span>·</span><span>2024</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal-up" data-cat="ai web" data-delay="0">
+          <div class="portfolio-card glass-card">
+            <div class="portfolio-img" style="background: linear-gradient(135deg, #00d4ff33 0%, #ff6ec722 100%);">
+              <div class="port-mockup pm-4"></div>
+              <div class="port-overlay">
+                <a href="#contact" class="port-btn">View Case Study</a>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <div class="port-tags"><span>AI Integration</span><span>Dashboard</span></div>
+              <h3>Orion Analytics</h3>
+              <p>Predictive analytics dashboard with AI-driven insights for enterprise supply chain management.</p>
+              <div class="port-meta"><span>+60% Decision Speed</span><span>·</span><span>2023</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal-up" data-cat="ecom web" data-delay="100">
+          <div class="portfolio-card glass-card">
+            <div class="portfolio-img" style="background: linear-gradient(135deg, #ff6ec733 0%, #00d4ff22 100%);">
+              <div class="port-mockup pm-5"></div>
+              <div class="port-overlay">
+                <a href="#contact" class="port-btn">View Case Study</a>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <div class="port-tags"><span>eCommerce</span><span>Web App</span></div>
+              <h3>Kova Streetwear</h3>
+              <p>Next-gen streetwear drop platform with AR try-on, limited edition timers, and hype mechanics.</p>
+              <div class="port-meta"><span>$2M Launch Revenue</span><span>·</span><span>2023</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal-up" data-cat="brand web" data-delay="200">
+          <div class="portfolio-card glass-card">
+            <div class="portfolio-img" style="background: linear-gradient(135deg, #7b2fff33 0%, #ff6ec722 100%);">
+              <div class="port-mockup pm-6"></div>
+              <div class="port-overlay">
+                <a href="#contact" class="port-btn">View Case Study</a>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <div class="port-tags"><span>Branding</span><span>Motion</span></div>
+              <h3>Helix Biotech</h3>
+              <p>Science-forward biotech rebrand with immersive 3D molecular animations and investor-ready deck.</p>
+              <div class="port-meta"><span>Rebrand of the Year</span><span>·</span><span>2023</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESS ========== -->
+  <section class="section process">
+    <div class="container">
+      <div class="section-label reveal-up">How We Work</div>
+      <h2 class="section-title reveal-up">Our <span class="gradient-text">Process</span></h2>
+      <p class="section-sub reveal-up">A refined four-phase method honed across 150+ projects. Predictable, transparent, and built for excellence.</p>
+      <div class="process-timeline">
+        <div class="process-line"></div>
+        <div class="process-step reveal-up" data-delay="0">
+          <div class="step-num">01</div>
+          <div class="step-card glass-card">
+            <h3>Discovery</h3>
+            <p>We dive deep into your goals, audience, and competitive landscape. A thorough brief becomes the compass for everything that follows.</p>
+            <ul><li>Strategy Workshop</li><li>Competitor Audit</li><li>Scope Definition</li></ul>
+          </div>
+        </div>
+        <div class="process-step reveal-up" data-delay="150">
+          <div class="step-num">02</div>
+          <div class="step-card glass-card">
+            <h3>Design</h3>
+            <p>From wireframes to high-fidelity prototypes, we iterate fast. You see it, feel it, and love it — before a single line of code is written.</p>
+            <ul><li>Wireframes & Flows</li><li>Design System</li><li>Interactive Prototype</li></ul>
+          </div>
+        </div>
+        <div class="process-step reveal-up" data-delay="300">
+          <div class="step-num">03</div>
+          <div class="step-card glass-card">
+            <h3>Build</h3>
+            <p>Precision engineering with daily updates. We build fast, test rigorously, and never compromise on quality or performance.</p>
+            <ul><li>Agile Development</li><li>QA & Performance</li><li>CMS Integration</li></ul>
+          </div>
+        </div>
+        <div class="process-step reveal-up" data-delay="450">
+          <div class="step-num">04</div>
+          <div class="step-card glass-card">
+            <h3>Launch & Grow</h3>
+            <p>Smooth deployment with zero drama. Post-launch, we monitor, optimize, and evolve your digital presence alongside your business.</p>
+            <ul><li>Deployment & Handoff</li><li>Analytics Setup</li><li>Ongoing Retainer</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-content reveal-left">
+        <div class="section-label">About Us</div>
+        <h2 class="section-title">A Studio That <span class="gradient-text">Gives a Damn</span></h2>
+        <p class="about-text">Zeevox Studio was born from a single conviction: most digital products are mediocre because they're treated like commodities. We treat them like art — with obsession, ownership, and pride.</p>
+        <p class="about-text">We're a tight-knit team of designers, engineers, and AI specialists. No bloated teams, no account managers, no diluted vision. Just the best people working on your project, every day.</p>
+        <div class="about-values">
+          <div class="value-pill">🎯 Outcome-Obsessed</div>
+          <div class="value-pill">⚡ Lightning Fast</div>
+          <div class="value-pill">🤖 AI-Native</div>
+          <div class="value-pill">🎨 Design-Led</div>
+        </div>
+        <a href="#contact" class="btn-primary">Work With Us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+      </div>
+      <div class="about-visual reveal-right">
+        <div class="about-card glass-card">
+          <div class="team-grid">
+            <div class="team-member">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #00d4ff, #7b2fff)">ZK</div>
+              <div class="member-info"><strong>Zara Khan</strong><span>Creative Director</span></div>
+            </div>
+            <div class="team-member">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #7b2fff, #ff6ec7)">AM</div>
+              <div class="member-info"><strong>Alex Mercer</strong><span>Lead Developer</span></div>
+            </div>
+            <div class="team-member">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #ff6ec7, #00d4ff)">SR</div>
+              <div class="member-info"><strong>Sofia Reyes</strong><span>AI Engineer</span></div>
+            </div>
+            <div class="team-member">
+              <div class="member-avatar" style="background: linear-gradient(135deg, #00d4ff, #ff6ec7)">JP</div>
+              <div class="member-info"><strong>James Park</strong><span>UX Strategist</span></div>
+            </div>
+          </div>
+          <div class="about-award">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <span>Awwwards Studio of the Year 2024</span>
+          </div>
+        </div>
+        <div class="about-orb orb-1"></div>
+        <div class="about-orb orb-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-label reveal-up">Client Love</div>
+      <h2 class="section-title reveal-up">What They <span class="gradient-text">Say</span></h2>
+      <div class="testimonials-track">
+        <div class="testimonials-slider" id="testimonialsSlider">
+
+          <div class="testimonial-card glass-card">
+            <div class="stars">★★★★★</div>
+            <p>"Zeevox didn't just build our website — they rebuilt our brand's entire digital perception. The attention to detail was beyond anything we've experienced in 12 years of working with agencies."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #00d4ff, #7b2fff)">CE</div>
+              <div><strong>Claire Evans</strong><span>CEO, NeuralFlow</span></div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card">
+            <div class="stars">★★★★★</div>
+            <p>"We tripled our online revenue in 4 months post-launch. The conversion-focused design and seamless checkout flow Zeevox built was directly responsible. Worth every penny, ten times over."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #ff6ec7, #7b2fff)">MT</div>
+              <div><strong>Marcus Torres</strong><span>Founder, Lumina Beauty Co.</span></div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card">
+            <div class="stars">★★★★★</div>
+            <p>"The AI chatbot they built handles 70% of our support tickets automatically. The team understood our product deeply and delivered in half the time we expected. Genuinely exceptional."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #7b2fff, #00d4ff)">PL</div>
+              <div><strong>Priya Lahiri</strong><span>CTO, Orion Analytics</span></div>
+            </div>
+          </div>
+
+          <div class="testimonial-card glass-card">
+            <div class="stars">★★★★★</div>
+            <p>"Zeevox took our $2M launch from 'nice website' to 'cultural moment'. The drop mechanics and AR try-on feature got us covered in Hypebeast and Complex. These guys are legends."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar" style="background: linear-gradient(135deg, #00d4ff, #ff6ec7)">DK</div>
+              <div><strong>Dom Kessler</strong><span>Creative Dir., Kova Streetwear</span></div>
+            </div>
+          </div>
+
+        </div>
+        <div class="slider-controls">
+          <button class="slider-prev" id="sliderPrev" aria-label="Previous">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </button>
+          <div class="slider-dots" id="sliderDots"></div>
+          <button class="slider-next" id="sliderNext" aria-label="Next">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="section faq">
+    <div class="container">
+      <div class="section-label reveal-up">FAQ</div>
+      <h2 class="section-title reveal-up">Common <span class="gradient-text">Questions</span></h2>
+      <div class="faq-grid">
+        <div class="faq-item reveal-up" data-delay="0">
+          <button class="faq-q">How long does a typical project take? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="faq-a"><p>Most web design & development projects take 4–12 weeks depending on scope. Landing pages can ship in 2 weeks. Complex SaaS products may take 3–6 months. We always provide a detailed timeline in our proposal.</p></div>
+        </div>
+        <div class="faq-item reveal-up" data-delay="50">
+          <button class="faq-q">What does a project typically cost? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="faq-a"><p>Our projects start from $5,000 for focused landing pages and range to $80,000+ for full-scale product builds. We offer fixed-price packages and custom retainers. We'll scope your project precisely before any commitment.</p></div>
+        </div>
+        <div class="faq-item reveal-up" data-delay="100">
+          <button class="faq-q">Do you work with early-stage startups? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="faq-a"><p>Absolutely. Some of our best work has been with seed-stage startups where we wear multiple hats — design, build, and strategy. We love being an early partner and growing with you.</p></div>
+        </div>
+        <div class="faq-item reveal-up" data-delay="150">
+          <button class="faq-q">How is AI actually used in your process? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="faq-a"><p>AI accelerates our workflow at every phase — from design iteration and copy generation to code review and QA automation. This means faster delivery without cost inflation. We also build AI features directly into products when relevant.</p></div>
+        </div>
+        <div class="faq-item reveal-up" data-delay="200">
+          <button class="faq-q">Will I own everything after the project? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="faq-a"><p>100%. Full IP transfer is standard in all our contracts. Code, designs, brand assets — everything is yours at handoff. No licensing games, no lock-in.</p></div>
+        </div>
+        <div class="faq-item reveal-up" data-delay="250">
+          <button class="faq-q">Do you offer post-launch support? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></button>
+          <div class="faq-a"><p>Yes. We offer monthly retainer packages ranging from basic maintenance to full growth partnerships. Many clients keep us on as their embedded digital team long after launch.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div class="contact-info reveal-left">
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Let's Build <span class="gradient-text">Something</span> Extraordinary</h2>
+        <p>Tell us about your project and we'll respond within 24 hours with a tailored strategy. No spam, no pressure.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>hello@zeevox.studio</span>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Remote-First · Worldwide Clients</span>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12,6 12,12 16,14"/></svg>
+            <span>Mon–Fri · 9AM–6PM UTC</span>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="Twitter/X">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Dribbble">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.017-8.04 6.4 1.73 1.35 3.92 2.165 6.29 2.165 1.42 0 2.77-.29 4-.815zm-11.62-2.073c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12-.26-.585-.54-1.167-.832-1.74C7.17 11.775 2.206 11.71 1.756 11.7l-.004.312c0 2.633.998 5.037 2.634 6.855zm-2.42-8.955c.46.008 4.917.09 9.005-1.175C9.6 4.09 8.18 2.122 7.984 1.856c-2.89 1.368-5.03 4-5.8 7.223zM10.16 2.19c.26.316 1.72 2.275 2.954 5.58 2.81-.005 5.027-.705 5.347-.776-.48-2.512-2.03-4.654-4.164-5.946a7.93 7.93 0 0 0-4.137 1.14zm7.17 6.434c-.34.09-2.72.822-5.682.783.24.632.457 1.282.652 1.944.07.24.145.473.207.707 3.38-.432 6.77.258 7.1.33-.056-1.17-.33-2.29-.793-3.295-.16.042-.328.082-.485.127v-.597z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="contact-form-wrap reveal-right">
+        <form class="contact-form glass-card" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="Alex Johnson" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="alex@company.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Company / Project Name</label>
+            <input type="text" placeholder="Acme Corp" />
+          </div>
+          <div class="form-group">
+            <label>Service Interested In</label>
+            <select>
+              <option value="">Select a service...</option>
+              <option>Web Design</option>
+              <option>Web Development</option>
+              <option>AI Integration</option>
+              <option>Brand Identity</option>
+              <option>eCommerce</option>
+              <option>Motion & 3D</option>
+              <option>Full Project</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Budget Range</label>
+            <select>
+              <option value="">Select budget...</option>
+              <option>$5K – $15K</option>
+              <option>$15K – $30K</option>
+              <option>$30K – $60K</option>
+              <option>$60K+</option>
+              <option>Let's discuss</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Tell Us About Your Project</label>
+            <textarea rows="4" placeholder="What are you building? What's the goal? Timeline? The more detail, the better..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full">
+            <span>Send Message</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22,4 12,14.01 9,11.01"/></svg>
+            <span>Message sent! We'll be in touch within 24 hours.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="logo.png" alt="Zeevox" class="footer-logo" />
+          <p>AI-Powered Web Design & Development Studio. Building digital experiences that captivate, convert, and endure.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Studio</h4>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#portfolio">Work</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <a href="#services">Web Design</a>
+            <a href="#services">Development</a>
+            <a href="#services">AI Integration</a>
+            <a href="#services">Branding</a>
+          </div>
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <a href="#">Twitter / X</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Dribbble</a>
+            <a href="#">Behance</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Zeevox Studio. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
